@@ -1,5 +1,7 @@
 # Drishiシ
 
+> **Drishi** name is derived from Dream (I got inspiration of this architecture from my dream) and that **シ** at the end is to give it a cute vibe/smile 😁.
+
 > Drishi engineered from scratch for fast, zero-dependency, on-device ARM64 CPU inference.
 
 `Drishiシ` replaces dense quadratic MLP stacks with **frozen orthogonalized Rademacher SimHash compasses** routing into tiny low-rank **INT4 micro-blocks** over an **O(1) complex-scalar Rotary-Decay** state mixer, paired with lightweight MQA attention (`per-row INT8`), nested **Matryoshka tied LM heads**, and **2-bit Hadamard-sketch on-demand KV-caches**.
