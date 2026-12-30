@@ -1,0 +1,12 @@
+[Train] Device=cuda | AMP(fp16)=True | train=27,430,166 toks | val=3,060,416 toks | val_B/tok=4.772
+[Train] Warm-starting Lite head via truncated SVD of tied emb...
+[Train] Model params: 206,920,448 (206.92M) | attn_layers=[1, 4]
+step     1/1500 | lr=1.25e-05 | cutie=10.1240 tier(lite)=9.7876 | gnorm=0.54 | util=99.9% (dead=17) ent=93.5% max=3.6% | flip=69.7% | 4706 tok/s | vram=5.86G
+step    50/1500 | lr=6.25e-04 | cutie=8.7097 tier(core)=8.9080 | gnorm=0.85 | util=100.0% (dead=0) ent=99.0% max=1.7% | flip=86.0% | 7853 tok/s | vram=7.42G
+step   100/1500 | lr=1.25e-03 | cutie=6.7364 tier(lite)=6.9836 | gnorm=0.60 | util=100.0% (dead=0) ent=98.3% max=2.2% | flip=81.1% | 7451 tok/s | vram=7.42G
+step   150/1500 | lr=1.50e-03 | cutie=5.9898 tier(core)=6.3404 | gnorm=0.39 | util=100.0% (dead=0) ent=97.6% max=2.6% | flip=79.2% | 7090 tok/s | vram=7.43G
+step   200/1500 | lr=1.49e-03 | cutie=5.5924 tier(deep)=5.9398 | gnorm=0.35 | util=100.0% (dead=0) ent=97.8% max=2.4% | flip=71.4% | 7252 tok/s | vram=7.43G
+step   250/1500 | lr=1.47e-03 | cutie=5.3100 tier(lite)=5.6327 | gnorm=0.36 | util=100.0% (dead=0) ent=97.9% max=2.3% | flip=67.0% | 7351 tok/s | vram=7.43G
+  [Val step 250] lite: bpb=1.722 | core: bpb=1.652 | deep: bpb=1.611 | cutie: bpb=1.584
+  -> new best_weights.pt (weights-only, cutie val BPB=1.5838)
+step   300/1500 | lr=1.44e-03 | cutie=5.1593 tier(lite)=5.5258 | gnorm=0.35 | util=100.0% (dead=0) ent=98.1% max=2.2% | flip=64.3% | 5662 tok/s | vram=7.43G

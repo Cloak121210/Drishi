@@ -1,0 +1,53 @@
+[Export] Embedded tokenizer hash: d44838d5b0274d5a (/content/v4/data/tokenizer.json)
+[Export] Wo sensitivity L_slot=0: INT4 rel_err=0.1067 cos=0.99436 | INT8 rel_err=0.0069 cos=0.99998
+[Export] Wo sensitivity L_slot=1: INT4 rel_err=0.1068 cos=0.99435 | INT8 rel_err=0.0070 cos=0.99998
+[Export] Hot-256 bucket from /content/v4/data/token_freq.npy: covers 55.49% of train tokens
+[Export] Building balanced MIPS clusters (C=256, hot_k=256) for Full (d=256) & Lite (d=64)...
+[Export] W_head_full audit: INT4(gs=64) rel=0.1293 cos=0.99174 | INT8(gs=64) rel=0.0071 cos=0.99997 | INT8(row) rel=0.0089 cos=0.99996 -> using INT8
+[Export] W_head_lite audit: INT4(gs=64) rel=0.0979 cos=0.99521 | INT8(row) rel=0.0053 cos=0.99999 -> using INT8
+[Export] Drishi v0.6 シ Done! /content/v4/drishi_v06.drishi (DRSH v5, 107.45 MB) in 9.5s
+         blocks=102.00 MB | heads=5.11 MB (full=int8, lite=int8) | attn=170.0 KB (wo_int8=False) | tables=130.0 KB | compass=21.0 KB
+         sample sparse block INT4 rel_err: U=0.1103, VT=0.1090
+[Export] Wrote DPR4 cross-runtime parity reference: /content/v4/parity_v06.bin
+Traceback (most recent call last):
+  File "/content/v4/export_v4.py", line 883, in <module>
+    main()
+    ~~~~^^
+  File "/content/v4/export_v4.py", line 872, in main
+    verify_fp32_vs_export(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        args.ckpt,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        max_tokens=args.verify_tokens,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/content/v4/export_v4.py", line 363, in verify_fp32_vs_export
+    exp_model = _load_drishi_into_torch_model(drishi_path, device)
+  File "/content/v4/export_v4.py", line 256, in _load_drishi_into_torch_model
+    with DrishiV4MappedModel(drishi_path) as m:
+         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/content/v4/format_v4.py", line 645, in __exit__
+    self.close()
+    ~~~~~~~~~~^^
+  File "/content/v4/format_v4.py", line 635, in close
+    self._mm.close()
+    ~~~~~~~~~~~~~~^^
+BufferError: cannot close exported pointers exist
+[Gate Cross-Check] GPU-dequant vs NumPy mmap (32 toks, Cutie): idx_mismatch=0 | max_err=1.431e-05
+
+[FP32-vs-Export Gate] /content/v4/best_weights.pt vs /content/v4/drishi_v06.drishi | segments=32 | tokens=12195 | bpt=4.7723 | device=cuda (IEEE FP32)
+Mode   |  FP32BPB |   ExpBPB |    Delta |  Top1% |  Top5% |  Flip%
+------------------------------------------------------------------
+Lite   |   1.1896 |   1.2027 |  +0.0131 |  77.9% |  80.4% | 30.88%
+Core   |   1.1177 |   1.1253 |  +0.0076 |  78.1% |  80.4% | 30.81%
+Deep   |   1.0713 |   1.0776 |  +0.0063 |  78.4% |  80.4% | 30.35%
+Cutie  |   1.0318 |   1.0378 |  +0.0060 |  80.0% |  81.2% | 29.45%
+
+=== PUSHING TO HF v06/baseline-reexport/ ===
+[HF] Uploading /content/v4/drishi_v06.drishi (107.4 MB) -> Cloak121210/drishi-v04-checkpoints/v06/baseline-reexport/drishi_v06.drishi ...
+[HF] Uploaded v06/baseline-reexport/drishi_v06.drishi
+[HF] Uploading /content/v4/parity_v06.bin (2.0 MB) -> Cloak121210/drishi-v04-checkpoints/v06/baseline-reexport/parity_v06.bin ...
+[HF] Uploaded v06/baseline-reexport/parity_v06.bin
+[HF] Uploading /content/v4/reexport_v06.log (0.0 MB) -> Cloak121210/drishi-v04-checkpoints/v06/baseline-reexport/reexport_v06.log ...

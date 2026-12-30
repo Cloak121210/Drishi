@@ -1,0 +1,297 @@
+{
+  "model_label": "Drishi v0.6 \u30b7",
+  "schema_version": 1,
+  "val_file": "data/val.bin",
+  "val_bytes_per_tok": 4.772321475250424,
+  "tokenizer_sha256_prefix": "d44838d5b0274d5a",
+  "total_tokens": 12195,
+  "selection_seed": 20261222,
+  "num_segments": 32,
+  "segments": [
+    {
+      "quartile": 3,
+      "start": 53741,
+      "end": 54213,
+      "length": 472
+    },
+    {
+      "quartile": 1,
+      "start": 99742,
+      "end": 99865,
+      "length": 123
+    },
+    {
+      "quartile": 1,
+      "start": 162952,
+      "end": 162975,
+      "length": 23
+    },
+    {
+      "quartile": 4,
+      "start": 191197,
+      "end": 191988,
+      "length": 791
+    },
+    {
+      "quartile": 4,
+      "start": 204350,
+      "end": 205171,
+      "length": 821
+    },
+    {
+      "quartile": 3,
+      "start": 411221,
+      "end": 411823,
+      "length": 602
+    },
+    {
+      "quartile": 3,
+      "start": 578639,
+      "end": 579057,
+      "length": 418
+    },
+    {
+      "quartile": 3,
+      "start": 604255,
+      "end": 604884,
+      "length": 629
+    },
+    {
+      "quartile": 2,
+      "start": 637080,
+      "end": 637292,
+      "length": 212
+    },
+    {
+      "quartile": 3,
+      "start": 833160,
+      "end": 833510,
+      "length": 350
+    },
+    {
+      "quartile": 4,
+      "start": 912048,
+      "end": 912920,
+      "length": 872
+    },
+    {
+      "quartile": 3,
+      "start": 1006794,
+      "end": 1007137,
+      "length": 343
+    },
+    {
+      "quartile": 2,
+      "start": 1201377,
+      "end": 1201605,
+      "length": 228
+    },
+    {
+      "quartile": 1,
+      "start": 1254266,
+      "end": 1254295,
+      "length": 29
+    },
+    {
+      "quartile": 3,
+      "start": 1381554,
+      "end": 1382170,
+      "length": 616
+    },
+    {
+      "quartile": 4,
+      "start": 1386855,
+      "end": 1387564,
+      "length": 709
+    },
+    {
+      "quartile": 1,
+      "start": 1435326,
+      "end": 1435391,
+      "length": 65
+    },
+    {
+      "quartile": 4,
+      "start": 1497212,
+      "end": 1498046,
+      "length": 834
+    },
+    {
+      "quartile": 4,
+      "start": 1552662,
+      "end": 1553348,
+      "length": 686
+    },
+    {
+      "quartile": 2,
+      "start": 1629821,
+      "end": 1630003,
+      "length": 182
+    },
+    {
+      "quartile": 3,
+      "start": 1695625,
+      "end": 1696157,
+      "length": 532
+    },
+    {
+      "quartile": 1,
+      "start": 1717736,
+      "end": 1717793,
+      "length": 57
+    },
+    {
+      "quartile": 2,
+      "start": 1877718,
+      "end": 1877945,
+      "length": 227
+    },
+    {
+      "quartile": 2,
+      "start": 1887328,
+      "end": 1887501,
+      "length": 173
+    },
+    {
+      "quartile": 4,
+      "start": 2152648,
+      "end": 2153398,
+      "length": 750
+    },
+    {
+      "quartile": 2,
+      "start": 2371960,
+      "end": 2372161,
+      "length": 201
+    },
+    {
+      "quartile": 4,
+      "start": 2398728,
+      "end": 2399433,
+      "length": 705
+    },
+    {
+      "quartile": 1,
+      "start": 2516840,
+      "end": 2516889,
+      "length": 49
+    },
+    {
+      "quartile": 2,
+      "start": 2638331,
+      "end": 2638473,
+      "length": 142
+    },
+    {
+      "quartile": 2,
+      "start": 2721113,
+      "end": 2721298,
+      "length": 185
+    },
+    {
+      "quartile": 1,
+      "start": 2770970,
+      "end": 2771016,
+      "length": 46
+    },
+    {
+      "quartile": 1,
+      "start": 2834321,
+      "end": 2834444,
+      "length": 123
+    }
+  ],
+  "probes": [
+    {
+      "id": "identity",
+      "label": "Identity (exact greedy)",
+      "turns": [
+        "<user> What is your name? <bot>"
+      ],
+      "mode": "cutie",
+      "head": "exact",
+      "tokens": 64,
+      "temp": 0.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "rep": 1.0,
+      "freq": 0.0,
+      "pres": 0.0,
+      "seed": 42
+    },
+    {
+      "id": "factual_qa",
+      "label": "Factual QA (gravity)",
+      "turns": [
+        "<user> What is gravity? <bot>"
+      ],
+      "mode": "cutie",
+      "head": "exact",
+      "tokens": 80,
+      "temp": 0.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "rep": 1.0,
+      "freq": 0.0,
+      "pres": 0.0,
+      "seed": 42
+    },
+    {
+      "id": "markdown_table",
+      "label": "Dense Markdown Table",
+      "turns": [
+        "<user> Make a concise Markdown table comparing Python, Rust, and C++ on speed, memory safety, and typical use case. <bot>"
+      ],
+      "mode": "cutie",
+      "head": "exact",
+      "tokens": 140,
+      "temp": 0.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "rep": 1.0,
+      "freq": 0.0,
+      "pres": 0.0,
+      "seed": 42
+    },
+    {
+      "id": "creative_verse",
+      "label": "Short Creative Verse",
+      "turns": [
+        "<user> Write a short poem about the ocean. <bot>"
+      ],
+      "mode": "cutie",
+      "head": "exact",
+      "tokens": 96,
+      "temp": 0.7,
+      "top_k": 0,
+      "top_p": 0.95,
+      "min_p": 0.05,
+      "rep": 1.05,
+      "freq": 0.0,
+      "pres": 0.0,
+      "seed": 42
+    },
+    {
+      "id": "multi_turn",
+      "label": "2-Turn Follow-up (persistent state)",
+      "turns": [
+        "<user> My favorite planet is Saturn because of its rings. <bot>",
+        "<user> Which planet did I just say is my favorite, and why? <bot>"
+      ],
+      "mode": "cutie",
+      "head": "exact",
+      "tokens": 64,
+      "temp": 0.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "rep": 1.0,
+      "freq": 0.0,
+      "pres": 0.0,
+      "seed": 42
+    }
+  ]
+}

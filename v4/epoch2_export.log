@@ -1,0 +1,20 @@
+[Export] Embedded tokenizer hash: d44838d5b0274d5a (/content/v4/data/tokenizer.json)
+[Export] Wo sensitivity L_slot=0: INT4 rel_err=0.1068 cos=0.99436 | INT8 rel_err=0.0069 cos=0.99998
+[Export] Wo sensitivity L_slot=1: INT4 rel_err=0.1068 cos=0.99435 | INT8 rel_err=0.0071 cos=0.99998
+[Export] Hot-256 bucket from /content/v4/data/token_freq.npy: covers 55.49% of train tokens
+[Export] Building balanced MIPS clusters (C=256, hot_k=256) for Full (d=256) & Lite (d=64)...
+[Export] W_head_full audit: INT4(gs=64) rel=0.1391 cos=0.99048 | INT8(gs=64) rel=0.0077 cos=0.99997 | INT8(row) rel=0.0102 cos=0.99995 -> using INT8
+[Export] W_head_lite audit: INT4(gs=64) rel=0.0970 cos=0.99534 | INT8(row) rel=0.0053 cos=0.99999 -> using INT8
+[Export] Drishi v0.6 シ Done! /content/v4/drishi_v06.drishi (DRSH v5, 107.45 MB) in 8.6s
+         blocks=102.00 MB | heads=5.11 MB (full=int8, lite=int8) | attn=170.0 KB (wo_int8=False) | tables=130.0 KB | compass=21.0 KB
+         sample sparse block INT4 rel_err: U=0.1091, VT=0.1092
+[Export] Wrote DPR4 cross-runtime parity reference: /content/v4/parity_v06.bin
+[Gate Cross-Check] GPU-dequant vs NumPy mmap (32 toks, Cutie): idx_mismatch=0 | max_err=1.717e-05
+
+[FP32-vs-Export Gate] /content/v4/e2_ckpt/best_weights.pt vs /content/v4/drishi_v06.drishi | segments=32 | tokens=12195 | bpt=4.7723 | device=cuda (IEEE FP32)
+Mode   |  FP32BPB |   ExpBPB |    Delta |  Top1% |  Top5% |  Flip%
+------------------------------------------------------------------
+Lite   |   1.1278 |   1.1461 |  +0.0182 |  78.3% |  79.9% | 33.28%
+Core   |   1.0502 |   1.0629 |  +0.0127 |  76.7% |  79.0% | 32.65%
+Deep   |   1.0034 |   1.0131 |  +0.0096 |  77.3% |  79.0% | 32.10%
+Cutie  |   0.9593 |   0.9672 |  +0.0080 |  79.1% |  79.9% | 31.66%

@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "vocab_size": 16384,
+  "special_tokens": {
+    "<pad>": 0,
+    "<eos>": 1,
+    "<user>": 2,
+    "<bot>": 3,
+    "<nl>": 4
+  },
+  "tokenizer_path": "/data/data/com.termux/files/home/drishi/v4/data/tokenizer.json",
+  "freq_path": "/data/data/com.termux/files/home/drishi/v4/data/token_freq.npy",
+  "train": {
+    "src_path": "/data/data/com.termux/files/home/drishi/data/Drishi_train_v1.txt",
+    "bin_path": "/data/data/com.termux/files/home/drishi/v4/data/train.bin",
+    "raw_utf8_bytes": 131086465,
+    "num_tokens": 27430166,
+    "num_docs": 71133,
+    "bytes_per_tok": 4.778916212173123,
+    "count_nl": 830169,
+    "count_double_nl": 344826,
+    "dtype": "uint16"
+  },
+  "val": {
+    "src_path": "/data/data/com.termux/files/home/drishi/data/Drishi_val_v1.txt",
+    "bin_path": "/data/data/com.termux/files/home/drishi/v4/data/val.bin",
+    "raw_utf8_bytes": 14605289,
+    "num_tokens": 3060416,
+    "num_docs": 7904,
+    "bytes_per_tok": 4.772321475250424,
+    "count_nl": 92808,
+    "count_double_nl": 38769,
+    "dtype": "uint16"
+  },
+  "top128_coverage_pct": 49.01574784490914,
+  "zero_freq_tokens": 298,
+  "rare_lt5_tokens": 405
+}

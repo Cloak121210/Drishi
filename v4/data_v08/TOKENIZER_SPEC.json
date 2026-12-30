@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "name": "drishi-v08-bpe16k-realnl",
+  "created_utc": "2026-12-23T12:15:29.673222+00:00",
+  "tokenizer_file": "tokenizer_v08.json",
+  "vocab_size": 16384,
+  "target_vocab_size": 16384,
+  "pre_tokenizer": "ByteLevel(add_prefix_space=False, use_regex=True)",
+  "decoder": "ByteLevel(add_prefix_space=True, trim_offsets=True, use_regex=True)",
+  "uses_real_newline": true,
+  "uses_legacy_nl_tag": false,
+  "special_tokens": {
+    "<pad>": 0,
+    "<eos>": 1,
+    "<user>": 2,
+    "<bot>": 3,
+    "<sys>": 4,
+    "<|rsv1|>": 5,
+    "<|rsv2|>": 6,
+    "<|rsv3|>": 7
+  },
+  "sha256": "6b0c1c22a643752b075216309f75e62c47d9cbc788a5b6e6996b61d8508c1d3b",
+  "tok_sha256_prefix": "2b7543a6221c0c6b",
+  "file_bytes": 1132483,
+  "train_sample_mb_target": 80.0,
+  "train_sample_by_domain": {
+    "fineweb": {
+      "docs": 7880,
+      "utf8_bytes": 37749288
+    },
+    "cosmopedia": {
+      "docs": 6671,
+      "utf8_bytes": 25169234
+    },
+    "code": {
+      "docs": 4683,
+      "utf8_bytes": 10105389
+    },
+    "math": {
+      "docs": 1375,
+      "utf8_bytes": 6713148
+    },
+    "wiki": {
+      "docs": 968,
+      "utf8_bytes": 4195306
+    }
+  },
+  "fertility_probes": {
+    "english_prose": {
+      "chars": 270,
+      "utf8_bytes": 270,
+      "tokens": 52,
+      "bytes_per_token": 5.1923076923076925,
+      "chars_per_token": 5.1923076923076925,
+      "roundtrip_exact": true
+    },
+    "markdown_table": {
+      "chars": 160,
+      "utf8_bytes": 164,
+      "tokens": 88,
+      "bytes_per_token": 1.8636363636363635,
+      "chars_per_token": 1.8181818181818181,
+      "roundtrip_exact": true
+    },
+    "python_code": {
+      "chars": 301,
+      "utf8_bytes": 301,
+      "tokens": 92,
+      "bytes_per_token": 3.2717391304347827,
+      "chars_per_token": 3.2717391304347827,
+      "roundtrip_exact": true
+    },
+    "cpp_code": {
+      "chars": 200,
+      "utf8_bytes": 200,
+      "tokens": 80,
+      "bytes_per_token": 2.5,
+      "chars_per_token": 2.5,
+      "roundtrip_exact": true
+    },
+    "math_latex": {
+      "chars": 192,
+      "utf8_bytes": 202,
+      "tokens": 94,
+      "bytes_per_token": 2.148936170212766,
+      "chars_per_token": 2.0425531914893615,
+      "roundtrip_exact": true
+    },
+    "literal_nl_tag": {
+      "chars": 133,
+      "utf8_bytes": 133,
+      "tokens": 37,
+      "bytes_per_token": 3.5945945945945947,
+      "chars_per_token": 3.5945945945945947,
+      "roundtrip_exact": true
+    },
+    "all_roundtrips_exact": true
+  },
+  "train_seconds": 92.57
+}

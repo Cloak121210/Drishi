@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "name": "drishi-v08-stage1",
+  "created_utc": "2026-12-23T13:07:39.257858+00:00",
+  "seed": 42,
+  "stream_mode": "range",
+  "vocab_size": 16384,
+  "special_tokens": {
+    "<pad>": 0,
+    "<eos>": 1,
+    "<user>": 2,
+    "<bot>": 3,
+    "<sys>": 4,
+    "<|rsv1|>": 5,
+    "<|rsv2|>": 6,
+    "<|rsv3|>": 7
+  },
+  "tokenizer_file": "tokenizer_v08.json",
+  "tokenizer_sha256": "6b0c1c22a643752b075216309f75e62c47d9cbc788a5b6e6996b61d8508c1d3b",
+  "tok_sha256_prefix": "2b7543a6221c0c6b",
+  "train_file": "train_stage1.bin",
+  "train_file_bytes": 1500009782,
+  "train_sha256": "f171cf0921b309e296c454b0674eb06809a412591b49a4c4afbe74ed47dd89eb",
+  "train_tokens": 750004891,
+  "train_docs": 822384,
+  "train_bytes_per_tok": 4.128783846824273,
+  "val_file": "val_stage1.bin",
+  "val_file_bytes": 3810542,
+  "val_sha256": "aba58ccbb757e840eceaec47a3ac3a50e334ae35c1a197b4ec151fb92492c324",
+  "val_tokens": 1905271,
+  "val_docs": 2109,
+  "val_bytes_per_tok": 3.7794350514966113,
+  "val_weighted_bytes_per_tok": 4.1095610909570315,
+  "val_segments": [
+    {
+      "domain": "fineweb",
+      "start": 0,
+      "end": 380246,
+      "bytes_per_tok": 4.188846168007027
+    },
+    {
+      "domain": "cosmopedia",
+      "start": 380246,
+      "end": 760297,
+      "bytes_per_tok": 4.717606321256884
+    },
+    {
+      "domain": "code",
+      "start": 760297,
+      "end": 1143808,
+      "bytes_per_tok": 2.9762849044747086
+    },
+    {
+      "domain": "math",
+      "start": 1143808,
+      "end": 1524255,
+      "bytes_per_tok": 3.3676648784193333
+    },
+    {
+      "domain": "wiki",
+      "start": 1524255,
+      "end": 1905271,
+      "bytes_per_tok": 3.6546208033258445
+    }
+  ],
+  "token_freq_file": "token_freq_v08.npy",
+  "top256_coverage_pct": 46.737538808930246,
+  "zero_freq_tokens": 28,
+  "val_train_hash_overlap": 0,
+  "shuffle": {
+    "num_buckets": 64,
+    "written_tokens": 750004891,
+    "written_docs": 822384
+  },
+  "domains": {
+    "fineweb": {
+      "repo": "HuggingFaceTB/smollm-corpus",
+      "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+      "subdir": "fineweb-edu-dedup",
+      "weight": 0.45,
+      "train_tokens": 337500141,
+      "train_docs": 307343,
+      "train_raw_utf8_bytes": 1428189661,
+      "train_bytes_per_tok": 4.231671301731397,
+      "rejected_docs": 73,
+      "val_file": "val_fineweb.bin",
+      "val_tokens": 380246,
+      "val_docs": 332,
+      "val_raw_utf8_bytes": 1592792,
+      "val_bytes_per_tok": 4.188846168007027,
+      "val_file_bytes": 760492,
+      "val_sha256": "3e1282ced07464b12e6103b4b992d7db5bc149e6b8a8359fc2ff99486415ea85",
+      "val_bps": 150,
+      "row_groups_read": 313,
+      "shards_opened": [
+        "fineweb-edu-dedup/train-00000-of-00234.parquet",
+        "fineweb-edu-dedup/train-00016-of-00234.parquet",
+        "fineweb-edu-dedup/train-00031-of-00234.parquet",
+        "fineweb-edu-dedup/train-00047-of-00234.parquet",
+        "fineweb-edu-dedup/train-00062-of-00234.parquet",
+        "fineweb-edu-dedup/train-00078-of-00234.parquet",
+        "fineweb-edu-dedup/train-00093-of-00234.parquet",
+        "fineweb-edu-dedup/train-00109-of-00234.parquet",
+        "fineweb-edu-dedup/train-00124-of-00234.parquet",
+        "fineweb-edu-dedup/train-00140-of-00234.parquet",
+        "fineweb-edu-dedup/train-00155-of-00234.parquet",
+        "fineweb-edu-dedup/train-00171-of-00234.parquet",
+        "fineweb-edu-dedup/train-00186-of-00234.parquet",
+        "fineweb-edu-dedup/train-00202-of-00234.parquet",
+        "fineweb-edu-dedup/train-00217-of-00234.parquet",
+        "fineweb-edu-dedup/train-00233-of-00234.parquet"
+      ],
+      "range_bytes_fetched": 907212861,
+      "elapsed_s": 1124.92,
+      "shards_selected": [
+        "fineweb-edu-dedup/train-00000-of-00234.parquet",
+        "fineweb-edu-dedup/train-00016-of-00234.parquet",
+        "fineweb-edu-dedup/train-00031-of-00234.parquet",
+        "fineweb-edu-dedup/train-00047-of-00234.parquet",
+        "fineweb-edu-dedup/train-00062-of-00234.parquet",
+        "fineweb-edu-dedup/train-00078-of-00234.parquet",
+        "fineweb-edu-dedup/train-00093-of-00234.parquet",
+        "fineweb-edu-dedup/train-00109-of-00234.parquet",
+        "fineweb-edu-dedup/train-00124-of-00234.parquet",
+        "fineweb-edu-dedup/train-00140-of-00234.parquet",
+        "fineweb-edu-dedup/train-00155-of-00234.parquet",
+        "fineweb-edu-dedup/train-00171-of-00234.parquet",
+        "fineweb-edu-dedup/train-00186-of-00234.parquet",
+        "fineweb-edu-dedup/train-00202-of-00234.parquet",
+        "fineweb-edu-dedup/train-00217-of-00234.parquet",
+        "fineweb-edu-dedup/train-00233-of-00234.parquet"
+      ],
+      "score_counts": {},
+      "dump_counts_top12": {
+        "CC-MAIN-2023-14": 10730,
+        "CC-MAIN-2023-50": 9875,
+        "CC-MAIN-2022-33": 9400,
+        "CC-MAIN-2023-23": 9229,
+        "CC-MAIN-2022-49": 7895,
+        "CC-MAIN-2022-27": 7748,
+        "CC-MAIN-2022-05": 7612,
+        "CC-MAIN-2021-04": 7573,
+        "CC-MAIN-2022-21": 7239,
+        "CC-MAIN-2023-40": 7234,
+        "CC-MAIN-2018-05": 7040,
+        "CC-MAIN-2021-43": 7030
+      }
+    },
+    "cosmopedia": {
+      "repo": "HuggingFaceTB/smollm-corpus",
+      "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+      "subdir": "cosmopedia-v2",
+      "weight": 0.3,
+      "train_tokens": 225000693,
+      "train_docs": 285353,
+      "train_raw_utf8_bytes": 1070454537,
+      "train_bytes_per_tok": 4.757561066711914,
+      "rejected_docs": 133,
+      "val_file": "val_cosmopedia.bin",
+      "val_tokens": 380051,
+      "val_docs": 479,
+      "val_raw_utf8_bytes": 1792931,
+      "val_bytes_per_tok": 4.717606321256884,
+      "val_file_bytes": 760102,
+      "val_sha256": "1baa9247860a443854ce33aab914b8900eaabcf3458429ae4d37ecc909a2502e",
+      "val_bps": 150,
+      "row_groups_read": 290,
+      "shards_opened": [
+        "cosmopedia-v2/train-00000-of-00104.parquet",
+        "cosmopedia-v2/train-00009-of-00104.parquet",
+        "cosmopedia-v2/train-00019-of-00104.parquet",
+        "cosmopedia-v2/train-00028-of-00104.parquet",
+        "cosmopedia-v2/train-00037-of-00104.parquet",
+        "cosmopedia-v2/train-00047-of-00104.parquet",
+        "cosmopedia-v2/train-00056-of-00104.parquet",
+        "cosmopedia-v2/train-00066-of-00104.parquet",
+        "cosmopedia-v2/train-00075-of-00104.parquet",
+        "cosmopedia-v2/train-00084-of-00104.parquet",
+        "cosmopedia-v2/train-00094-of-00104.parquet",
+        "cosmopedia-v2/train-00103-of-00104.parquet"
+      ],
+      "range_bytes_fetched": 673376460,
+      "elapsed_s": 557.17,
+      "shards_selected": [
+        "cosmopedia-v2/train-00000-of-00104.parquet",
+        "cosmopedia-v2/train-00009-of-00104.parquet",
+        "cosmopedia-v2/train-00019-of-00104.parquet",
+        "cosmopedia-v2/train-00028-of-00104.parquet",
+        "cosmopedia-v2/train-00037-of-00104.parquet",
+        "cosmopedia-v2/train-00047-of-00104.parquet",
+        "cosmopedia-v2/train-00056-of-00104.parquet",
+        "cosmopedia-v2/train-00066-of-00104.parquet",
+        "cosmopedia-v2/train-00075-of-00104.parquet",
+        "cosmopedia-v2/train-00084-of-00104.parquet",
+        "cosmopedia-v2/train-00094-of-00104.parquet",
+        "cosmopedia-v2/train-00103-of-00104.parquet"
+      ],
+      "score_counts": {},
+      "dump_counts_top12": {}
+    },
+    "code": {
+      "repo": "affjljoo3581/stack-edu",
+      "revision": "b9d29ba29c3a5bc6dd7819588c756cfaa819f9ac",
+      "subdir": null,
+      "weight": 0.12,
+      "train_tokens": 90001704,
+      "train_docs": 144833,
+      "train_raw_utf8_bytes": 264024323,
+      "train_bytes_per_tok": 2.933548047045865,
+      "rejected_docs": 892280,
+      "val_file": "val_code.bin",
+      "val_tokens": 383511,
+      "val_docs": 609,
+      "val_raw_utf8_bytes": 1141438,
+      "val_bytes_per_tok": 2.9762849044747086,
+      "val_file_bytes": 767022,
+      "val_sha256": "7384ffecbf6c3002a105e34ee75dca65d6f67d31d5d298965f56d3bd351910fa",
+      "val_bps": 150,
+      "row_groups_read": 1044,
+      "shards_opened": [
+        "C/00000.parquet",
+        "C/00002.parquet",
+        "C/00003.parquet",
+        "C/00005.parquet",
+        "Cpp/00000.parquet",
+        "Cpp/00006.parquet",
+        "Cpp/00011.parquet",
+        "Cpp/00017.parquet",
+        "JavaScript/00000.parquet",
+        "JavaScript/00005.parquet",
+        "JavaScript/00009.parquet",
+        "JavaScript/00014.parquet",
+        "Python/00000.parquet",
+        "Python/00009.parquet",
+        "Python/00019.parquet",
+        "Python/00028.parquet",
+        "Rust/00000.parquet",
+        "Rust/00001.parquet",
+        "SQL/00000.parquet",
+        "SQL/00002.parquet",
+        "SQL/00005.parquet",
+        "SQL/00007.parquet",
+        "TypeScript/00000.parquet",
+        "TypeScript/00001.parquet",
+        "TypeScript/00002.parquet",
+        "TypeScript/00003.parquet"
+      ],
+      "range_bytes_fetched": 1171958935,
+      "elapsed_s": 1217.8,
+      "languages": {
+        "Python": {
+          "target_share_of_code": 0.45,
+          "shards_selected": [
+            "Python/00000.parquet",
+            "Python/00009.parquet",
+            "Python/00019.parquet",
+            "Python/00028.parquet"
+          ],
+          "train_tokens": 40500175,
+          "train_docs": 75072,
+          "train_bytes_per_tok": 2.976384077352752,
+          "val_tokens": 171233,
+          "val_docs": 271,
+          "rejected_docs": 269080,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 71916,
+            "5": 3156
+          },
+          "license_counts": {
+            "no_license": 67773,
+            "permissive": 7299
+          }
+        },
+        "Cpp": {
+          "target_share_of_code": 0.15,
+          "shards_selected": [
+            "Cpp/00000.parquet",
+            "Cpp/00006.parquet",
+            "Cpp/00011.parquet",
+            "Cpp/00017.parquet"
+          ],
+          "train_tokens": 13500061,
+          "train_docs": 17916,
+          "train_bytes_per_tok": 2.88138698039957,
+          "val_tokens": 57316,
+          "val_docs": 58,
+          "rejected_docs": 137215,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 17888,
+            "5": 28
+          },
+          "license_counts": {
+            "permissive": 1703,
+            "no_license": 16213
+          }
+        },
+        "JavaScript": {
+          "target_share_of_code": 0.15,
+          "shards_selected": [
+            "JavaScript/00000.parquet",
+            "JavaScript/00005.parquet",
+            "JavaScript/00009.parquet",
+            "JavaScript/00014.parquet"
+          ],
+          "train_tokens": 13500017,
+          "train_docs": 22696,
+          "train_bytes_per_tok": 2.9507224324236034,
+          "val_tokens": 58767,
+          "val_docs": 130,
+          "rejected_docs": 140232,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 21247,
+            "5": 1449
+          },
+          "license_counts": {
+            "no_license": 20509,
+            "permissive": 2187
+          }
+        },
+        "TypeScript": {
+          "target_share_of_code": 0.1,
+          "shards_selected": [
+            "TypeScript/00000.parquet",
+            "TypeScript/00001.parquet",
+            "TypeScript/00002.parquet",
+            "TypeScript/00003.parquet"
+          ],
+          "train_tokens": 9000367,
+          "train_docs": 14444,
+          "train_bytes_per_tok": 3.0207059334358255,
+          "val_tokens": 38219,
+          "val_docs": 71,
+          "rejected_docs": 281159,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 14249,
+            "5": 195
+          },
+          "license_counts": {
+            "permissive": 3812,
+            "no_license": 10632
+          }
+        },
+        "Rust": {
+          "target_share_of_code": 0.05,
+          "shards_selected": [
+            "Rust/00000.parquet",
+            "Rust/00001.parquet"
+          ],
+          "train_tokens": 4500272,
+          "train_docs": 3989,
+          "train_bytes_per_tok": 3.0735248891622553,
+          "val_tokens": 19745,
+          "val_docs": 19,
+          "rejected_docs": 33556,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 3986,
+            "5": 3
+          },
+          "license_counts": {
+            "permissive": 1460,
+            "no_license": 2529
+          }
+        },
+        "C": {
+          "target_share_of_code": 0.05,
+          "shards_selected": [
+            "C/00000.parquet",
+            "C/00002.parquet",
+            "C/00003.parquet",
+            "C/00005.parquet"
+          ],
+          "train_tokens": 4500128,
+          "train_docs": 7237,
+          "train_bytes_per_tok": 2.6802344288873563,
+          "val_tokens": 19052,
+          "val_docs": 42,
+          "rejected_docs": 23800,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 7104,
+            "5": 133
+          },
+          "license_counts": {
+            "no_license": 6591,
+            "permissive": 646
+          }
+        },
+        "SQL": {
+          "target_share_of_code": 0.05,
+          "shards_selected": [
+            "SQL/00000.parquet",
+            "SQL/00002.parquet",
+            "SQL/00005.parquet",
+            "SQL/00007.parquet"
+          ],
+          "train_tokens": 4500684,
+          "train_docs": 3479,
+          "train_bytes_per_tok": 2.5920473421373287,
+          "val_tokens": 19179,
+          "val_docs": 18,
+          "rejected_docs": 7238,
+          "used_score3_fallback": false,
+          "score_counts": {
+            "4": 3357,
+            "5": 122
+          },
+          "license_counts": {
+            "no_license": 3010,
+            "permissive": 469
+          }
+        }
+      },
+      "code_min_score": 4,
+      "permissive_only": false
+    },
+    "math": {
+      "repo": "HuggingFaceTB/finemath",
+      "revision": "e92b25a616738fe95dc186b64dfb19f9c8525594",
+      "subdir": "finemath-4plus",
+      "weight": 0.08,
+      "train_tokens": 60000285,
+      "train_docs": 38984,
+      "train_raw_utf8_bytes": 196677392,
+      "train_bytes_per_tok": 3.2779409631137586,
+      "rejected_docs": 22,
+      "val_file": "val_math.bin",
+      "val_tokens": 380447,
+      "val_docs": 263,
+      "val_raw_utf8_bytes": 1281218,
+      "val_bytes_per_tok": 3.3676648784193333,
+      "val_file_bytes": 760894,
+      "val_sha256": "6b8d90ae23d64f0ca89b7dd00679b9e21968fea494651b05827d6de2025e56fa",
+      "val_bps": 150,
+      "row_groups_read": 41,
+      "shards_opened": [
+        "finemath-4plus/train-00000-of-00064.parquet",
+        "finemath-4plus/train-00009-of-00064.parquet",
+        "finemath-4plus/train-00018-of-00064.parquet",
+        "finemath-4plus/train-00027-of-00064.parquet",
+        "finemath-4plus/train-00036-of-00064.parquet",
+        "finemath-4plus/train-00045-of-00064.parquet",
+        "finemath-4plus/train-00054-of-00064.parquet",
+        "finemath-4plus/train-00063-of-00064.parquet"
+      ],
+      "range_bytes_fetched": 108744094,
+      "elapsed_s": 129.16,
+      "shards_selected": [
+        "finemath-4plus/train-00000-of-00064.parquet",
+        "finemath-4plus/train-00009-of-00064.parquet",
+        "finemath-4plus/train-00018-of-00064.parquet",
+        "finemath-4plus/train-00027-of-00064.parquet",
+        "finemath-4plus/train-00036-of-00064.parquet",
+        "finemath-4plus/train-00045-of-00064.parquet",
+        "finemath-4plus/train-00054-of-00064.parquet",
+        "finemath-4plus/train-00063-of-00064.parquet"
+      ],
+      "score_counts": {
+        "4": 35152,
+        "5": 3832
+      },
+      "dump_counts_top12": {}
+    },
+    "wiki": {
+      "repo": "wikimedia/wikipedia",
+      "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+      "subdir": "20231101.en",
+      "weight": 0.05,
+      "train_tokens": 37502068,
+      "train_docs": 45871,
+      "train_raw_utf8_bytes": 137262166,
+      "train_bytes_per_tok": 3.660122583106617,
+      "rejected_docs": 176,
+      "val_file": "val_wiki.bin",
+      "val_tokens": 381016,
+      "val_docs": 426,
+      "val_raw_utf8_bytes": 1392469,
+      "val_bytes_per_tok": 3.6546208033258445,
+      "val_file_bytes": 762032,
+      "val_sha256": "0140f8e65315cbc0235bbafd92115a81591fd07bbb9eeac35ac03f1566dc64ba",
+      "val_bps": 181,
+      "row_groups_read": 49,
+      "shards_opened": [
+        "20231101.en/train-00000-of-00041.parquet",
+        "20231101.en/train-00006-of-00041.parquet",
+        "20231101.en/train-00011-of-00041.parquet",
+        "20231101.en/train-00017-of-00041.parquet",
+        "20231101.en/train-00023-of-00041.parquet",
+        "20231101.en/train-00029-of-00041.parquet",
+        "20231101.en/train-00034-of-00041.parquet",
+        "20231101.en/train-00040-of-00041.parquet"
+      ],
+      "range_bytes_fetched": 84020241,
+      "elapsed_s": 90.54,
+      "shards_selected": [
+        "20231101.en/train-00000-of-00041.parquet",
+        "20231101.en/train-00006-of-00041.parquet",
+        "20231101.en/train-00011-of-00041.parquet",
+        "20231101.en/train-00017-of-00041.parquet",
+        "20231101.en/train-00023-of-00041.parquet",
+        "20231101.en/train-00029-of-00041.parquet",
+        "20231101.en/train-00034-of-00041.parquet",
+        "20231101.en/train-00040-of-00041.parquet"
+      ],
+      "score_counts": {},
+      "dump_counts_top12": {}
+    }
+  },
+  "elapsed_seconds": 3129.52
+}
