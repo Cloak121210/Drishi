@@ -1,0 +1,53 @@
+# Model weights & checkpoints (hosted on Hugging Face, not Git)
+*.drishi
+*.pt
+*.pth
+*.safetensors
+*.gguf
+checkpoints/
+
+# Parity dumps & large binary datasets / corpora
+parity*.bin
+*.bin
+*.npy
+data/Drishi_train_v1.txt
+data/Drishi_val_v1.txt
+
+# Compiled C++ binaries & build artifacts
+trainer/drishi_train
+trainer/grad_check
+trainer/parity_dump
+v4/drishi_v4
+v9/drishi_v09
+*.o
+*.so
+*.dylib
+*.out
+a.out
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+**/.cache/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
