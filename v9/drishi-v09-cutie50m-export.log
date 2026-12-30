@@ -1,0 +1,15 @@
+[{"stream_name":"stdout","time":9.329859442,"data":"[Export] Drishiシ v0.9 DRSH v6 | V=16384 d=256 L=12 K=8/2 B=5 m=32 | emb_int8=True | flags=0x5 | tok=2b7543a6221c0c6b\n"}
+,{"stream_name":"stdout","time":10.035698886,"data":"[Export] WROTE /kaggle/working/drishi_v09_cutie50m_sft_i8e.drishi: 32,152,192 bytes (30.66 MiB / 32.15 MB)\n"}
+,{"stream_name":"stdout","time":10.035734756,"data":"  offsets: compass=256 head_p=73856(1.11MB) head_t=1187968(3.21MB) attn=4399744(1.01MB) blocks=5413504(26.74MB)\n"}
+,{"stream_name":"stdout","time":10.214502546,"data":"[DPR6] wrote tier=cutie T=16 routing=(16, 12, 8) logits=(16, 16384)\n"}
+,{"stream_name":"stdout","time":10.295992429,"data":"[DPR6] wrote tier=lite T=16 routing=(16, 12, 2) logits=(16, 16384)\n"}
+,{"stream_name":"stdout","time":10.859054259,"data":"  drishi_v09_cutie50m_sft_i8e.drishi: 32,152,192 B (30.66 MiB)\n"}
+,{"stream_name":"stdout","time":10.85908814,"data":"  parity_cutie50m_i8e.bin: 2,104,928 B (2.01 MiB)\n"}
+,{"stream_name":"stdout","time":10.859093965,"data":"EXPORT DONE in 9.7s!\n"}
+,{"stream_name":"stderr","time":13.797197329,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":13.797242464,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14.201496024,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14.201540816,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15.234008511,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16.633986465,"data":"[NbConvertApp] Writing 280612 bytes to __results__.html\n"}
+]

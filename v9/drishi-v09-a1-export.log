@@ -1,0 +1,16 @@
+[{"stream_name":"stdout","time":2.628487433,"data":"RUN: /usr/bin/python3 -u /kaggle/input/datasets/cloak121210/drishi-v09-code/export_v09.py --ckpt /kaggle/input/notebooks/cloak121210/drishi-v09-a1-stage1-chunk3/best_weights.pt --out /kaggle/working/drishi_v09_stage1.drishi --tokenizer /kaggle/input/notebooks/cloak121210/drishi-v0-8-stage-1-dataset-build/tokenizer_v08.json --parity-out /kaggle/working/parity_v09.bin --parity-tokens /kaggle/input/notebooks/cloak121210/drishi-v0-8-stage-1-dataset-build/val_fineweb.bin --parity-len 16\n"}
+,{"stream_name":"stdout","time":17.757762897,"data":"[Export] Drishiシ v0.9 DRSH v6 | V=16384 d=384 L=12 K=8/2 B=7 m=32 | tok=2b7543a6221c0c6b\n"}
+,{"stream_name":"stdout","time":22.042580618,"data":"[Export] WROTE /kaggle/working/drishi_v09_stage1.drishi: 168,033,920 bytes (160.25 MiB / 168.03 MB)\n"}
+,{"stream_name":"stdout","time":22.042611717,"data":"  offsets: compass=256 head_p=119680(1.11MB) head_t=1233792(4.26MB) attn=5494400(2.11MB) blocks=7601792(160.43MB)\n"}
+,{"stream_name":"stdout","time":22.306428112,"data":"[DPR6] wrote tier=cutie T=16 routing=(16, 12, 8) logits=(16, 16384)\n"}
+,{"stream_name":"stdout","time":22.406847324,"data":"[DPR6] wrote tier=lite T=16 routing=(16, 12, 2) logits=(16, 16384)\n"}
+,{"stream_name":"stdout","time":23.100353671,"data":"OUT drishi_v09_stage1.drishi: 168,033,920 bytes (160.25 MiB)\n"}
+,{"stream_name":"stdout","time":23.100394221,"data":"OUT parity_v09.bin: 2,104,928 bytes (2.01 MiB)\n"}
+,{"stream_name":"stdout","time":23.100400535,"data":"EXPORT COMPLETE in 21.5s\n"}
+,{"stream_name":"stderr","time":26.117538044,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26.117573097,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26.562971647,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26.56300519,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.581798689,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.183101124,"data":"[NbConvertApp] Writing 282223 bytes to __results__.html\n"}
+]
