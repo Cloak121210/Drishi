@@ -138,10 +138,6 @@ python3 v9/test_torch_v09.py
 
 ---
 
-## Note on Repository Name
-
-GitHub repository slugs only allow ASCII characters (`A-Z`, `a-z`, `0-9`, `-`, `_`, `.`), so the URL slug is **`Cloak121210/Drishi`** for the **`Drishiシ`** project.
-
 ## License
 
 Apache License 2.0 — see [`LICENSE`](LICENSE).
